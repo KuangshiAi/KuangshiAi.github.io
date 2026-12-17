@@ -38,6 +38,9 @@ ninja.data = [{
           section: "News",},{id: "news-two-first-author-full-papers-and-one-short-paper-accepted-to-ieee-vis-2026",
           title: 'Two first-author full papers and one short paper accepted to IEEE VIS 2026!...',
           description: "",
+          section: "News",},{id: "news-i-passed-my-oral-candidacy-exam-and-now-i-am-officially-a-ph-d-candidate",
+          title: '🎓 I passed my oral candidacy exam, and now I am officially a...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
